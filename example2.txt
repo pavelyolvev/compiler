@@ -1,0 +1,17 @@
+program var dim x, y, z, result, i # begin
+    x as 10b; /* Инициализация переменных */
+    y as 20;
+    z as 5o;
+    if x LT y then
+	    result as x plus z;
+    else
+	    result as x mult y; /* Условный оператор */
+    for i as 1 to i LT 5 do
+	    write(i)        /* Цикл с фиксированным числом итераций */
+	    i as i plus 1;
+    while result GT 0 do
+	    write(result) /* Условный цикл */
+	    result as result min 1;
+    read(x, y, z); /* Ввод и вывод */
+    write(x plus y plus z);
+end.

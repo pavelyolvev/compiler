@@ -1,0 +1,28 @@
+program
+var
+    dim x, y, z, result, i #
+begin
+    /* Инициализация переменных */
+    x as 10b;
+    y as 20.1;
+    z as 5o;
+
+    /* Условный оператор */
+    if x LT y then
+        result as x plus z;
+    else /*Воспринимает как начало следующего присваивания*/
+        result as x mult y;
+
+    /* Цикл с фиксированным числом итераций */
+    for i as 1 to 5 do
+        write(i);
+
+    /* Условный цикл */
+    while result GT 0 do
+        write(result);
+        result as result min z;
+
+    /* Ввод и вывод */
+    read(x, y, z);
+    write(x plus y plus z);
+end.

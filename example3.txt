@@ -1,0 +1,8 @@
+program var dim x, y @ begin
+    x as 1.2; /* Инициализация переменных */
+    for y as 1 to y LT 5 do
+	    write(x plus y)        /* Цикл с фиксированным числом итераций */
+	    y as y plus 1;
+	read(x, y);
+	write(x div y);
+end.

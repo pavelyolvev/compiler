@@ -1,0 +1,6 @@
+program var dim x, y # begin
+    x as 101b; /* Инициализация переменных */
+    y as 011b;
+    write(x and y);
+    write(x or y);
+end.
